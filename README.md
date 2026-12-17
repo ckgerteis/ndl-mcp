@@ -2,6 +2,13 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.22306174.svg)](https://doi.org/10.5281/zenodo.22306174)
 
+> **Retired.** This repository is no longer developed, and is archived read-only.
+> Its tools, under the same names and with the fixes made since v1.2.4, are in
+> [bibliograph-mcp](https://github.com/ckgerteis/bibliograph-mcp), one server for the
+> whole family. To load this source alone there, pass `--only ndl` (or set
+> `BIBLIOGRAPH_ONLY=ndl`). Releases up to v1.2.4 stay published and citable at
+> their Zenodo DOIs; cite the release you actually used.
+
 An MCP server for searching 国立国会図書館サーチ (NDL Search), operated by the National Diet Library of Japan, over the SRU `searchRetrieve` interface.
 
 Third in a series with [`cinii-mcp`](https://github.com/ckgerteis/cinii-mcp) and [`jstage-mcp`](https://github.com/ckgerteis/jstage-mcp), and sharing their response envelope: typed query and script, matching mode, graduated breadth, per-item `matched_in`, typed diagnostics, a loggable receipt, attribution.
